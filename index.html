@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova | Innovating the Future with Technology</title>
+    <meta name="description" content="TechNova is a premium IT company providing cutting-edge software development, AI solutions, and cloud computing.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- SwiperJS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Custom Cursor -->
+    <div id="cursor"></div>
+    <div id="cursor-dot"></div>
+
+    <!-- Loading Screen -->
+    <div id="loader">
+        <div class="loader-content">
+            <div class="loader-spinner"></div>
+            <h2 class="gradient-text" style="margin-top: 20px;">TechNova</h2>
+        </div>
+    </div>
+
+    <!-- Scroll Progress Indicator -->
+    <div id="scroll-progress"></div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fas fa-microchip"></i>
+                Tech<span>Nova</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#team">Team</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <div class="theme-toggle" id="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </div>
+                <a href="#contact" class="btn btn-primary">Start Project</a>
+                <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-subtitle" data-aos="fade-up">Driving Digital Excellence</span>
+                <h1 class="hero-title" data-aos="fade-up" data-aos-delay="200">
+                    Innovating the Future with <span class="gradient-text" id="typing-text"></span>
+                </h1>
+                <p class="hero-description" data-aos="fade-up" data-aos-delay="400">
+                    We deliver high-end digital solutions, from AI-driven analytics to robust cloud architectures. Transform your business with TechNova.
+                </p>
+                <div class="hero-btns" data-aos="fade-up" data-aos-delay="600">
+                    <a href="#services" class="btn btn-primary">Our Services</a>
+                    <a href="#portfolio" class="btn btn-outline">View Portfolio</a>
+                </div>
+            </div>
+        </div>
+        <!-- Abstract Background Animation Elements -->
+        <div class="hero-shape hero-shape-1"></div>
+        <div class="hero-shape hero-shape-2"></div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="section-padding bg-secondary">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item" data-aos="zoom-in">
+                    <h3 class="counter" data-target="250">0</h3>
+                    <p>Projects Completed</p>
+                </div>
+                <div class="stat-item" data-aos="zoom-in" data-aos-delay="200">
+                    <h3 class="counter" data-target="50">0</h3>
+                    <p>Global Partners</p>
+                </div>
+                <div class="stat-item" data-aos="zoom-in" data-aos-delay="400">
+                    <h3 class="counter" data-target="15">0</h3>
+                    <p>Years Experience</p>
+                </div>
+                <div class="stat-item" data-aos="zoom-in" data-aos-delay="600">
+                    <h3 class="counter" data-target="99">0</h3>
+                    <p>Customer Satisfaction</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section-padding" id="about">
+        <div class="container">
+            <div style="display: flex; gap: 50px; align-items: center; flex-wrap: wrap;">
+                <div style="flex: 1; min-width: 300px;" data-aos="fade-right">
+                    <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=800" alt="About TechNova" class="glass-card" style="padding: 10px;">
+                </div>
+                <div style="flex: 1; min-width: 300px;" data-aos="fade-left">
+                    <span class="gradient-text font-tech">Who We Are</span>
+                    <h2 style="margin: 20px 0; font-size: 35px;">Empowering Businesses with Cutting-Edge Tech</h2>
+                    <p style="color: var(--text-secondary); margin-bottom: 30px;">
+                        TechNova is more than just a software house. We are pioneers of digital transformation, helping startups and enterprises scale through innovation. Our team of experts specializes in solving complex challenges with elegant technology.
+                    </p>
+                    <ul style="margin-bottom: 30px;">
+                        <li style="margin-bottom: 10px;"><i class="fas fa-check-circle" style="color: var(--accent-cyan);"></i> Innovative AI Integration</li>
+                        <li style="margin-bottom: 10px;"><i class="fas fa-check-circle" style="color: var(--accent-cyan);"></i> Scalable Cloud Infrastructure</li>
+                        <li style="margin-bottom: 10px;"><i class="fas fa-check-circle" style="color: var(--accent-cyan);"></i> Advanced Cybersecurity Protocols</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline">Read More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section-padding bg-secondary" id="services">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 60px;" data-aos="fade-up">
+                <span class="gradient-text font-tech">Our Expertise</span>
+                <h2 style="font-size: 35px; margin-top: 10px;">Future-Ready IT Services</h2>
+            </div>
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="glass-card service-card" data-aos="fade-up">
+                    <i class="fas fa-code"></i>
+                    <h3>Web Development</h3>
+                    <p style="color: var(--text-secondary);">Building high-performance, responsive websites using the latest frameworks and technologies.</p>
+                </div>
+                <!-- Service 2 -->
+                <div class="glass-card service-card" data-aos="fade-up" data-aos-delay="100">
+                    <i class="fas fa-brain"></i>
+                    <h3>AI & Machine Learning</h3>
+                    <p style="color: var(--text-secondary);">Empowering your data with intelligent algorithms to drive better business decisions.</p>
+                </div>
+                <!-- Service 3 -->
+                <div class="glass-card service-card" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fas fa-cloud"></i>
+                    <h3>Cloud Solutions</h3>
+                    <p style="color: var(--text-secondary);">Seamless cloud migration and management for maximum scalability and reliability.</p>
+                </div>
+                <!-- Service 4 -->
+                <div class="glass-card service-card" data-aos="fade-up" data-aos-delay="300">
+                    <i class="fas fa-shield-halved"></i>
+                    <h3>Cybersecurity</h3>
+                    <p style="color: var(--text-secondary);">Protecting your digital assets with advanced security protocols and threat detection.</p>
+                </div>
+                <!-- Service 5 -->
+                <div class="glass-card service-card" data-aos="fade-up" data-aos-delay="400">
+                    <i class="fas fa-mobile-screen-button"></i>
+                    <h3>Mobile Apps</h3>
+                    <p style="color: var(--text-secondary);">Creating intuitive and powerful native and cross-platform mobile applications.</p>
+                </div>
+                <!-- Service 6 -->
+                <div class="glass-card service-card" data-aos="fade-up" data-aos-delay="500">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>Data Analytics</h3>
+                    <p style="color: var(--text-secondary);">Turning raw data into actionable insights with professional visualization and analysis.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="section-padding" id="portfolio">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 60px;" data-aos="fade-up">
+                <span class="gradient-text font-tech">Our Work</span>
+                <h2 style="font-size: 35px; margin-top: 10px;">Featured Projects</h2>
+            </div>
+            
+            <div class="portfolio-filters" data-aos="fade-up">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web</button>
+                <button class="filter-btn" data-filter="ai">AI</button>
+                <button class="filter-btn" data-filter="cloud">Cloud</button>
+            </div>
+
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="web" data-aos="zoom-in">
+                    <div class="portfolio-img">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800" alt="Project 1">
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h4 class="gradient-text">E-Commerce Platform</h4>
+                        <p>Modern Web Solution</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="ai" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="portfolio-img">
+                        <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=800" alt="Project 2">
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h4 class="gradient-text">Neural Predictive Tool</h4>
+                        <p>AI & Machine Learning</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="cloud" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="portfolio-img">
+                        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=800" alt="Project 3">
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h4 class="gradient-text">Cloud Infrastructure</h4>
+                        <p>Enterprise Scalability</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section-padding bg-secondary">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 60px;" data-aos="fade-up">
+                <span class="gradient-text font-tech">Clients Feedback</span>
+                <h2 style="font-size: 35px; margin-top: 10px;">What They Say</h2>
+            </div>
+            
+            <div class="swiper testimonialSwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="glass-card" style="text-align: center;">
+                            <i class="fas fa-quote-left gradient-text" style="font-size: 30px; margin-bottom: 20px;"></i>
+                            <p style="font-style: italic; margin-bottom: 20px;">"TechNova transformed our legacy system into a modern cloud powerhouse. Their expertise in AI is truly world-class."</p>
+                            <h4>John Doe</h4>
+                            <span style="color: var(--accent-cyan);">CEO, DataCorp</span>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="glass-card" style="text-align: center;">
+                            <i class="fas fa-quote-left gradient-text" style="font-size: 30px; margin-bottom: 20px;"></i>
+                            <p style="font-style: italic; margin-bottom: 20px;">"The team is incredibly responsive and professional. Our mobile app user engagement tripled after their UI/UX redesign."</p>
+                            <h4>Jane Smith</h4>
+                            <span style="color: var(--accent-cyan);">Product Manager, TechFlow</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section-padding" id="contact">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 60px;" data-aos="fade-up">
+                <span class="gradient-text font-tech">Get In Touch</span>
+                <h2 style="font-size: 35px; margin-top: 10px;">Ready to Start Your Project?</h2>
+            </div>
+            
+            <div style="display: flex; gap: 50px; flex-wrap: wrap;">
+                <div style="flex: 1; min-width: 300px;" data-aos="fade-right">
+                    <div class="glass-card" style="height: 100%;">
+                        <h3>Contact Info</h3>
+                        <div style="margin-top: 30px;">
+                            <div style="display: flex; gap: 20px; margin-bottom: 25px;">
+                                <i class="fas fa-location-dot gradient-text"></i>
+                                <div>
+                                    <p style="font-weight: 600;">Location</p>
+                                    <p style="color: var(--text-secondary);">123 Tech Square, Silicon Valley, CA</p>
+                                </div>
+                            </div>
+                            <div style="display: flex; gap: 20px; margin-bottom: 25px;">
+                                <i class="fas fa-phone gradient-text"></i>
+                                <div>
+                                    <p style="font-weight: 600;">Phone</p>
+                                    <p style="color: var(--text-secondary);">+1 (234) 567-890</p>
+                                </div>
+                            </div>
+                            <div style="display: flex; gap: 20px; margin-bottom: 25px;">
+                                <i class="fas fa-envelope gradient-text"></i>
+                                <div>
+                                    <p style="font-weight: 600;">Email</p>
+                                    <p style="color: var(--text-secondary);">info@technova.com</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div style="flex: 2; min-width: 300px;" data-aos="fade-left">
+                    <form id="contact-form" class="glass-card">
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 20px;">
+                            <input type="text" placeholder="Your Name" style="background: rgba(255,255,255,0.05); border: 1px solid var(--glass-border); padding: 15px; border-radius: 10px; color: #fff;">
+                            <input type="email" placeholder="Your Email" style="background: rgba(255,255,255,0.05); border: 1px solid var(--glass-border); padding: 15px; border-radius: 10px; color: #fff;">
+                        </div>
+                        <input type="text" placeholder="Subject" style="width: 100%; background: rgba(255,255,255,0.05); border: 1px solid var(--glass-border); padding: 15px; border-radius: 10px; color: #fff; margin-bottom: 20px;">
+                        <textarea placeholder="Message" rows="5" style="width: 100%; background: rgba(255,255,255,0.05); border: 1px solid var(--glass-border); padding: 15px; border-radius: 10px; color: #fff; margin-bottom: 20px;"></textarea>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="#" class="logo footer-logo">
+                        <i class="fas fa-microchip"></i>
+                        Tech<span>Nova</span>
+                    </a>
+                    <p style="color: var(--text-secondary); margin-top: 20px;">Driving the digital age forward with innovation, integrity, and excellence. Your partner in digital transformation.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4 style="margin-bottom: 25px;">Quick Links</h4>
+                    <ul style="color: var(--text-secondary);">
+                        <li style="margin-bottom: 12px;"><a href="#home">Home</a></li>
+                        <li style="margin-bottom: 12px;"><a href="#about">About</a></li>
+                        <li style="margin-bottom: 12px;"><a href="#services">Services</a></li>
+                        <li style="margin-bottom: 12px;"><a href="#portfolio">Portfolio</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4 style="margin-bottom: 25px;">Services</h4>
+                    <ul style="color: var(--text-secondary);">
+                        <li style="margin-bottom: 12px;"><a href="#">Web Dev</a></li>
+                        <li style="margin-bottom: 12px;"><a href="#">AI Solutions</a></li>
+                        <li style="margin-bottom: 12px;"><a href="#">Cloud Hosting</a></li>
+                        <li style="margin-bottom: 12px;"><a href="#">Cyber Security</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4 style="margin-bottom: 25px;">Newsletter</h4>
+                    <p style="color: var(--text-secondary); margin-bottom: 20px;">Subscribe to stay updated with the latest tech trends.</p>
+                    <div style="display: flex; gap: 10px;">
+                        <input type="email" placeholder="Email" style="flex: 1; background: rgba(255,255,255,0.05); border: 1px solid var(--glass-border); padding: 10px; border-radius: 10px; color: #fff;">
+                        <button class="btn btn-primary" style="padding: 10px 15px;"><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align: center; padding-top: 30px; border-top: 1px solid var(--glass-border); color: var(--text-secondary);">
+                <p>&copy; 2026 TechNova IT Solutions. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- GSAP Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.5/ScrollTrigger.min.js"></script>
+    
+    <!-- AOS Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- SwiperJS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
